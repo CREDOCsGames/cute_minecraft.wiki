@@ -1,1 +1,1 @@
-Welcome to the cute_minecraft wiki!
+"큐브" 페이지가 생성되었습니다.
